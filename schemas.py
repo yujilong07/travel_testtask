@@ -2,7 +2,7 @@ from datetime import date, datetime
 from pydantic import BaseModel
 
 
-# ── Place ─────────────────────────────────────────────────────────────────────
+#Place
 
 class PlaceCreate(BaseModel):
     external_id: int
@@ -26,7 +26,7 @@ class PlaceOut(BaseModel):
     model_config = {"from_attributes": True}
 
 
-# ── Project ───────────────────────────────────────────────────────────────────
+#Project 
 
 class ProjectCreate(BaseModel):
     name: str
